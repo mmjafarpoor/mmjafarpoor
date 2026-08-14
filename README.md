@@ -7,7 +7,7 @@ I'm a Frontend Developer focused on building modern, responsive, and user-friend
 ## 🛠️ Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,js,tailwind,git,github,figma,postman,swagger" />
+  <img src="https://skillicons.dev/icons?i=react,js,tailwind,git,github,figma,postman" />
 </p>
 
 ### ⚛️ Frontend & State Management
