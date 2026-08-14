@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi, I'm Mohammad Mehdi Jafarpoor 👋
+💻 Frontend Developer | React.js 
 
-<!--
-**mmjafarpoor/mmjafarpoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Technologies & Tools
 
-Here are some ideas to get you started:
+### Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,js,tailwind,zustand,reactrouter" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Forms & Validation
+<p>
+  <img src="https://skillicons.dev/icons?i=formik,yup" />
+</p>
+
+### API & Documentation
+<p>
+  <img src="https://skillicons.dev/icons?i=postman,swagger" />
+</p>
+
+### Design & Maps
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,leaflet" />
+</p>
+
+### Version Control
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github" />
+</p>
+
+### Other
+<p>
+  ⚡ REST API &nbsp; • &nbsp; 📱 Responsive Design &nbsp; • &nbsp; 🎬 Framer Motion
+</p>
+
