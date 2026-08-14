@@ -33,3 +33,9 @@
   ⚡ REST API &nbsp; • &nbsp; 📱 Responsive Design &nbsp; • &nbsp; 🎬 Framer Motion
 </p>
 
+### 📫 Connect with me
+
+[![Telegram](https://img.shields.io/badge/Telegram-@mmjafarpoor-26A5E4?logo=telegram&logoColor=white)](https://t.me/mmjafarpoor)
+
+[![GitHub](https://img.shields.io/badge/GitHub-@mmjafarpoor-black?logo=github&logoColor=white)](https://github.com/mmjafarpoor)
+
