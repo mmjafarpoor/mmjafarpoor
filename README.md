@@ -50,6 +50,8 @@ I'm a Frontend Developer focused on building modern, responsive, and user-friend
 
 [![Telegram](https://img.shields.io/badge/Telegram-@mmjafarpoor-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mmjafarpoor)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-@mmjafarpoor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mmjafarpoor/)
+
 [![Instagram](https://img.shields.io/badge/Instagram-@mmjafarpoor-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mmjafarpoor)
 
 [![GitHub](https://img.shields.io/badge/GitHub-@mmjafarpoor-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mmjafarpoor)
