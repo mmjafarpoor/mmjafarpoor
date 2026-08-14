@@ -37,5 +37,7 @@
 
 [![Telegram](https://img.shields.io/badge/Telegram-@mmjafarpoor-26A5E4?logo=telegram&logoColor=white)](https://t.me/mmjafarpoor)
 
+[![Instagram](https://img.shields.io/badge/Instagram-@mmjafarpoor-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mmjafarpoor)
+
 [![GitHub](https://img.shields.io/badge/GitHub-@mmjafarpoor-black?logo=github&logoColor=white)](https://github.com/mmjafarpoor)
 
